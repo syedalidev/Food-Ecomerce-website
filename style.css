@@ -1,0 +1,68 @@
+/* *{
+    padding: 0;
+    margin: 0;
+}
+
+:root{
+    --bodycolor: black;
+    ---whitecolor: white ;
+}
+
+ body{
+   width: 100vw;
+   height: 100vh;
+
+   display: flex;
+   align-items: center;
+   justify-content: center;
+   background-image: url(https://media.istockphoto.com/id/959262284/vector/cartoon-cute-hand-drawn-fast-food-seamless-pattern.jpg?s=612x612&w=0&k=20&c=vFFQaAumzV5TeDUlP_NsGzHh5UqeXxyFNTqVVghdwQ0=);
+} 
+
+
+
+input{
+    padding: 10px 60px 10px 15px    ;
+    margin-top: 40px;
+    border: 2px solid black;
+    border-radius: 20px;
+
+}
+
+h1{
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+
+.container-form{
+    justify-content: center;
+    flex-direction: column;
+
+    text-align: center;
+    width: 400px;
+    height: 500px;
+    background-color: rgba(0, 250, 29, 0.46);
+    padding: 20px;
+    border: 2px solid black;
+    border-radius: 2%;
+}
+
+.btnsign{
+    padding: 10px 15px;
+    background-color: var(--bodycolor);
+    color: var(---whitecolor) ;
+    border: none;
+    border-radius: 20px;
+}
+.btnlogin{
+    padding: 10px 15px;
+    background-color: var(--bodycolor);
+    color: var(---whitecolor) ;
+    border: none;
+    border-radius: 20px;
+}
+
+a{
+    color: var(---whitecolor);
+}
+button{
+    margin-top: 50px    ;
+} */
